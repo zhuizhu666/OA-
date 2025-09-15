@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+
+    <parent>
+        <groupId>com.seeyon</groupId>
+        <artifactId>apps-root</artifactId>
+        <version>8233649593917284003-standard-V9.0SP1-release_20250518-SNAPSHOT</version>
+    </parent>
+
+    <modelVersion>4.0.0</modelVersion>
+
+    <artifactId>apps-customize</artifactId>
+    <version>${apps.version}</version>
+
+
+    <dependencies>
+
+        <dependency>
+            <groupId>com.seeyon</groupId>
+            <artifactId>ctp-portal</artifactId>
+            <version>${ctp.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>com.seeyon</groupId>
+            <artifactId>cip-service</artifactId>
+            <version>${cip.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>com.seeyon</groupId>
+            <artifactId>cip-api</artifactId>
+            <version>${cip.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>com.seeyon</groupId>
+            <artifactId>ctp-portal</artifactId>
+            <version>${ctp.version}</version>
+            <scope>provided</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>com.seeyon</groupId>
+            <artifactId>ctp-form</artifactId>
+            <version>${ctp.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.seeyon</groupId>
+            <artifactId>apps-collaboration</artifactId>
+            <version>${apps.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.seeyon</groupId>
+            <artifactId>apps-soap</artifactId>
+            <version>${apps.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.seeyon</groupId>
+            <artifactId>apps-api</artifactId>
+            <version>${apps.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.seeyon</groupId>
+            <artifactId>cap-core</artifactId>
+            <version>${cap.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.seeyon.ocip</groupId>
+            <artifactId>ocip-common</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.squareup.okhttp3</groupId>
+            <artifactId>okhttp</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>cn.hutool</groupId>
+            <artifactId>hutool-all</artifactId>
+            <version>5.8.26</version>
+        </dependency>
+    </dependencies>
+
+
+
+
+
+
+</project>

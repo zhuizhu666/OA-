@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ctpConfig>
+    <kkSupplier>
+        <TemplateCode mark="{VE}" desc="供应商表单模板编号">IOSCAS</TemplateCode>
+
+
+        <url name="url" desc="金蝶集成服务器地址">http://wm-finance.weimiaocaishang.com/k3cloud/</url>
+        <acctId name="acctId">6879a920d88383</acctId>
+        <username name="username">interface</username>
+        <appId name="appId">318700_5+3MXygtznrY2XwEw2Xq6c9G3sR/3LOt</appId>
+        <appSecret name="appSecret">afb9abc94ef2451697e55a6819e632d3</appSecret>
+        <lcId name="lcId">2052</lcId>
+    </kkSupplier>
+
+</ctpConfig>

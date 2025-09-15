@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ctpConfig>
+    <kkTimedTaskSharing>
+        <taskTemplateCode mark="{VE}" desc="同步银行网点信息">TBYHWDXX</taskTemplateCode>
+        <taskTemplateCodeA mark="{VE}" desc="银行网点查询">YHWDCX</taskTemplateCodeA>
+    </kkTimedTaskSharing>
+
+</ctpConfig>
